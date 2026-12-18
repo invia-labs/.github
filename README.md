@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/README.md" width="600" alt="invia.">
+<img src="invia-logo-loop.svg" width="600" alt="invia.">
 
 # Invia Labs
 
