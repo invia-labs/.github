@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/invia-labs/.github/main/profile/invia-logo-loop.svg" width="600" alt="invia.">
+<img src="profile/README.md" width="600" alt="invia.">
 
 # Invia Labs
 
